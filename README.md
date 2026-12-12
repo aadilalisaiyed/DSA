@@ -62,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/aadilalisaiyed/DSA/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/aadilalisaiyed/DSA/tree/master/0035-search-insert-position) |
+| [0069-sqrtx](https://github.com/aadilalisaiyed/DSA/tree/master/0069-sqrtx) |
 | [0240-search-a-2d-matrix-ii](https://github.com/aadilalisaiyed/DSA/tree/master/0240-search-a-2d-matrix-ii) |
 | [0410-split-array-largest-sum](https://github.com/aadilalisaiyed/DSA/tree/master/0410-split-array-largest-sum) |
 | [0493-reverse-pairs](https://github.com/aadilalisaiyed/DSA/tree/master/0493-reverse-pairs) |
@@ -214,6 +215,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/aadilalisaiyed/DSA/tree/master/0013-roman-to-integer) |
 | [0029-divide-two-integers](https://github.com/aadilalisaiyed/DSA/tree/master/0029-divide-two-integers) |
 | [0050-powx-n](https://github.com/aadilalisaiyed/DSA/tree/master/0050-powx-n) |
+| [0069-sqrtx](https://github.com/aadilalisaiyed/DSA/tree/master/0069-sqrtx) |
 | [0231-power-of-two](https://github.com/aadilalisaiyed/DSA/tree/master/0231-power-of-two) |
 | [0263-ugly-number](https://github.com/aadilalisaiyed/DSA/tree/master/0263-ugly-number) |
 | [0282-expression-add-operators](https://github.com/aadilalisaiyed/DSA/tree/master/0282-expression-add-operators) |
@@ -390,4 +392,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2333-minimum-sum-of-squared-difference](https://github.com/aadilalisaiyed/DSA/tree/master/2333-minimum-sum-of-squared-difference) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/aadilalisaiyed/DSA/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
