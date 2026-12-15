@@ -217,6 +217,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0050-powx-n](https://github.com/aadilalisaiyed/DSA/tree/master/0050-powx-n) |
 | [0069-sqrtx](https://github.com/aadilalisaiyed/DSA/tree/master/0069-sqrtx) |
 | [0231-power-of-two](https://github.com/aadilalisaiyed/DSA/tree/master/0231-power-of-two) |
+| [0258-add-digits](https://github.com/aadilalisaiyed/DSA/tree/master/0258-add-digits) |
 | [0263-ugly-number](https://github.com/aadilalisaiyed/DSA/tree/master/0263-ugly-number) |
 | [0282-expression-add-operators](https://github.com/aadilalisaiyed/DSA/tree/master/0282-expression-add-operators) |
 | [0836-rectangle-overlap](https://github.com/aadilalisaiyed/DSA/tree/master/0836-rectangle-overlap) |
@@ -383,6 +384,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0258-add-digits](https://github.com/aadilalisaiyed/DSA/tree/master/0258-add-digits) |
 | [3498-reverse-degree-of-a-string](https://github.com/aadilalisaiyed/DSA/tree/master/3498-reverse-degree-of-a-string) |
 ## Breadth-First Search
 |  |
@@ -396,4 +398,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/aadilalisaiyed/DSA/tree/master/0069-sqrtx) |
+## Number Theory
+|  |
+| ------- |
+| [0258-add-digits](https://github.com/aadilalisaiyed/DSA/tree/master/0258-add-digits) |
 <!---LeetCode Topics End-->
